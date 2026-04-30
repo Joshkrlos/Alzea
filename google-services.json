@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "109709393536",
+    "project_id": "alzheimer-460ba",
+    "storage_bucket": "alzheimer-460ba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:109709393536:android:961f9edc9c655b6f463065",
+        "android_client_info": {
+          "package_name": "com.itesca.edu.alzheimer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJIeXjgYf5e2CQd5tWJ8zgrmL89qtXMmY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
